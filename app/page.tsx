@@ -1,0 +1,109 @@
+import Image from "next/image";
+import Link from "next/link";
+import styles from "./page.module.css";
+
+const mapUrl = "https://maps.app.goo.gl/RLXGCs4xCiCg9mtB6";
+const whatsappUrl = "https://wa.me/254740321016";
+
+const collection = [
+	{
+		image: "/lookbook-drape.png",
+		alt: "Black and ivory statement dress on display",
+		label: "THE COLLECTION",
+		title: "Made to turn heads",
+		width: 225,
+		height: 225,
+	},
+	{
+		image: "/lookbook-tailoring.png",
+		alt: "White tailored outfit displayed in the boutique",
+		label: "REFINED STYLE",
+		title: "Modern tailoring",
+		width: 415,
+		height: 739,
+	},
+	{
+		image: "/lookbook-knit.png",
+		alt: "Bright pink knit and black skirt styled on a mannequin",
+		label: "A POP OF COLOUR",
+		title: "Colour confidence",
+		width: 194,
+		height: 259,
+	},
+	{
+		image: "/lookbook-bag.png",
+		alt: "Pink statement handbag with gold-tone details",
+		label: "FINISHING TOUCHES",
+		title: "Accessories to love",
+		width: 415,
+		height: 739,
+	},
+];
+
+export default function LandingPage() {
+	return (
+		<main className={styles.landing}>
+			<header className={styles.nav}>
+				<Link href="#top" className={styles.brand} aria-label="Jay&apos;s Posh Boutique home">
+					<Image src="/boutique-brand-mark.png" alt="" width={48} height={48} priority />
+					<span>Jay&apos;s Posh Boutique</span>
+				</Link>
+				<nav aria-label="Main navigation">
+					<Link href="#collection">Collection</Link>
+					<Link href="#visit">Visit us</Link>
+					<a className={styles.navCta} href={whatsappUrl} target="_blank" rel="noreferrer">WhatsApp us <span>↗</span></a>
+				</nav>
+			</header>
+
+			<section className={styles.hero} id="top" aria-labelledby="hero-title">
+				<div className={styles.heroContent}>
+					<p className={styles.eyebrow}>NAIROBI · STYLE · PERSONALITY</p>
+					<h1 id="hero-title" className={styles.wordmark}>
+						Jay&apos;s Posh Boutique
+					</h1>
+					<p className={styles.tagline}>A little something lovely, just for you.</p>
+					<div className={styles.heroActions}>
+						<a className={`${styles.button} ${styles.buttonGold}`} href="#collection">Explore the collection <span>↓</span></a>
+						<a className={`${styles.button} ${styles.buttonOutline}`} href={mapUrl} target="_blank" rel="noreferrer">Find our boutique <span>↗</span></a>
+					</div>
+					<div className={styles.heroLocation}><span className={styles.locationDot} /> NAIROBI, KENYA</div>
+				</div>
+				<div className={styles.scrollCue} aria-hidden="true">SCROLL TO DISCOVER <span>↓</span></div>
+			</section>
+
+			<section className={styles.collectionSection} id="collection">
+				<div className={styles.sectionHeading}>
+					<div><p className={styles.eyebrow}>A PEEK INSIDE</p><h2>Pieces with personality.</h2></div>
+					<p>Find a look that feels like you.<br />There&apos;s always something lovely in store.</p>
+				</div>
+				<div className={styles.lookbook}>
+					{collection.map((item, index) => (
+						<article className={styles.tile} data-collection-item={index + 1} key={item.image}>
+							<div className={styles.tileImage}><Image src={item.image} alt={item.alt} width={item.width} height={item.height} /></div>
+							<div className={styles.tileCaption}><span>{item.label}</span><h3>{item.title}</h3></div>
+						</article>
+					))}
+				</div>
+			</section>
+
+			<section className={styles.visit} id="visit">
+				<div className={styles.visitPhoto}><Image src="/boutique-exterior.jpg" alt="The entrance to Jay&apos;s Posh Boutique in Nairobi" width={623} height={900} /></div>
+				<div className={styles.visitCopy}>
+					<p className={styles.eyebrow}>COME SAY HELLO</p>
+					<h2>Good style is even better in person.</h2>
+					<p>Come in, browse the collection, and let us help you find something you love.</p>
+					<div className={styles.visitActions}>
+						<a href={mapUrl} target="_blank" rel="noreferrer">Get directions <span>↗</span></a>
+						<a href="tel:+254740321016">Call the boutique <span>↗</span></a>
+					</div>
+				</div>
+			</section>
+
+			<footer className={styles.footer}>
+				<div className={styles.footerBrand}><Image src="/boutique-brand-mark.png" alt="" width={38} height={38} /><span>Jay&apos;s Posh Boutique</span></div>
+				<p>Made for the love of looking lovely.</p>
+				<a href={whatsappUrl} target="_blank" rel="noreferrer">Say hello on WhatsApp <span>↗</span></a>
+			</footer>
+		</main>
+	);
+}
