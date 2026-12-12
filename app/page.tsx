@@ -4,6 +4,7 @@ import styles from "./page.module.css";
 
 const mapUrl = "https://maps.app.goo.gl/RLXGCs4xCiCg9mtB6";
 const whatsappUrl = "https://wa.me/254740321016";
+const instagramUrl = "https://www.instagram.com/jays.poshboutique/";
 
 const collection = [
 	{
@@ -111,6 +112,7 @@ export default function LandingPage() {
 			<footer className={styles.footer}>
 				<div className={styles.footerBrand}><Image src="/boutique-brand-mark.png" alt="" width={38} height={38} /><span>Jay&apos;s Posh Boutique</span></div>
 				<p>Made for the love of looking lovely.</p>
+				<a href={instagramUrl} target="_blank" rel="noreferrer" aria-label="Follow Jay's Posh Boutique on Instagram">◎ Instagram <span>↗</span></a>
 				<a href={whatsappUrl} target="_blank" rel="noreferrer">Say hello on WhatsApp <span>↗</span></a>
 			</footer>
 		</main>
