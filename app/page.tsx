@@ -3,6 +3,7 @@ import Link from "next/link";
 import styles from "./page.module.css";
 
 const mapUrl = "https://maps.app.goo.gl/RLXGCs4xCiCg9mtB6";
+const googleBusinessUrl = "https://share.google/x5wv8Xrbz0IuihtwV";
 const whatsappUrl = "https://wa.me/254740321016";
 const instagramUrl = "https://www.instagram.com/jays.poshboutique/";
 
@@ -56,6 +57,15 @@ function WhatsAppIcon() {
 		<svg className={styles.socialIcon} viewBox="0 0 24 24" fill="none" aria-hidden="true">
 			<path d="M20.2 11.7a8.2 8.2 0 0 1-12.1 7.2L3.5 20l1.1-4.4a8.2 8.2 0 1 1 15.6-3.9Z" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />
 			<path d="M9 8.3c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.5l.7 1.7c.1.3 0 .5-.2.7l-.5.6c-.2.2-.2.4-.1.6.5.9 1.2 1.6 2.1 2.1.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.7-.1l1.6.8c.3.2.4.3.4.5 0 .3-.2 1.1-.7 1.5-.5.5-1.2.7-2 .5-1-.2-2.3-.8-3.6-2-1.1-1-1.9-2.3-2.1-3.3-.2-.9.1-1.7.5-2.2Z" fill="currentColor" />
+		</svg>
+	);
+}
+
+function LocationIcon() {
+	return (
+		<svg className={styles.socialIcon} viewBox="0 0 24 24" fill="none" aria-hidden="true">
+			<path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
+			<circle cx="12" cy="10" r="2.3" stroke="currentColor" strokeWidth="1.8" />
 		</svg>
 	);
 }
@@ -122,6 +132,7 @@ export default function LandingPage() {
 					</div>
 					<div className={styles.visitActions}>
 						<a href={mapUrl} target="_blank" rel="noreferrer">Get directions <span>↗</span></a>
+						<a href={googleBusinessUrl} target="_blank" rel="noreferrer"><LocationIcon /> Google Business Profile <span>↗</span></a>
 						<a href="tel:+254740321016">Call the boutique <span>↗</span></a>
 						<a href={`${whatsappUrl}?text=${encodeURIComponent("Hi, what are your opening hours today?")}`} target="_blank" rel="noreferrer"><WhatsAppIcon /> Ask on WhatsApp <span>↗</span></a>
 					</div>
