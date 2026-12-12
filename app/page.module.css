@@ -416,6 +416,19 @@
 	font: 14px Georgia, "Times New Roman", serif;
 }
 
+.detailLink {
+	width: fit-content;
+	color: #553f2d;
+	font: 14px Georgia, "Times New Roman", serif;
+	text-decoration-color: #a77e48;
+	text-underline-offset: 3px;
+}
+
+.detailLink span {
+	margin-left: 3px;
+	color: #a77e48;
+}
+
 .visitActions {
 	margin-top: 20px;
 	display: flex;
@@ -614,6 +627,10 @@
 	}
 
 	.visitDetails strong {
+		font-size: 13px;
+	}
+
+	.detailLink {
 		font-size: 13px;
 	}
 

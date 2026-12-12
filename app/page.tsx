@@ -125,16 +125,15 @@ export default function LandingPage() {
 				<div className={styles.visitCopy}>
 					<p className={styles.eyebrow}>COME SAY HELLO</p>
 					<h2>Good style is even better in person.</h2>
-					<p>Visit us on Argwings Kodhek Road in Nairobi. Message us to confirm today&apos;s opening hours or ask about a piece before you visit.</p>
+					<p>Visit us on Argwings Kodhek Road in Nairobi. Check our Google profile for current opening hours and visit information.</p>
 					<div className={styles.visitDetails}>
 						<div><span>FIND US</span><strong>Argwings Kodhek Road, Nairobi</strong></div>
-						<div><span>OPENING HOURS</span><strong>Message us for today&apos;s hours</strong></div>
+						<div><span>OPENING HOURS</span><a className={styles.detailLink} href={googleBusinessUrl} target="_blank" rel="noreferrer">See current hours on Google <span>↗</span></a></div>
 					</div>
 					<div className={styles.visitActions}>
 						<a href={mapUrl} target="_blank" rel="noreferrer">Get directions <span>↗</span></a>
 						<a href={googleBusinessUrl} target="_blank" rel="noreferrer"><LocationIcon /> Google Business Profile <span>↗</span></a>
 						<a href="tel:+254740321016">Call the boutique <span>↗</span></a>
-						<a href={`${whatsappUrl}?text=${encodeURIComponent("Hi, what are your opening hours today?")}`} target="_blank" rel="noreferrer"><WhatsAppIcon /> Ask on WhatsApp <span>↗</span></a>
 					</div>
 				</div>
 			</section>
