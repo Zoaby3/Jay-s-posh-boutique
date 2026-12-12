@@ -10,7 +10,7 @@ const collection = [
 		image: "/lookbook-drape.png",
 		alt: "Black and ivory statement dress on display",
 		label: "THE COLLECTION",
-		title: "Made to turn heads",
+		title: "Statement dresses",
 		width: 225,
 		height: 225,
 	},
@@ -18,7 +18,7 @@ const collection = [
 		image: "/lookbook-tailoring.png",
 		alt: "White tailored outfit displayed in the boutique",
 		label: "REFINED STYLE",
-		title: "Modern tailoring",
+		title: "Tailored looks",
 		width: 415,
 		height: 739,
 	},
@@ -26,7 +26,7 @@ const collection = [
 		image: "/lookbook-knit.png",
 		alt: "Bright pink knit and black skirt styled on a mannequin",
 		label: "A POP OF COLOUR",
-		title: "Colour confidence",
+		title: "Colourful separates",
 		width: 194,
 		height: 259,
 	},
@@ -34,7 +34,7 @@ const collection = [
 		image: "/lookbook-bag.png",
 		alt: "Pink statement handbag with gold-tone details",
 		label: "FINISHING TOUCHES",
-		title: "Accessories to love",
+		title: "Statement accessories",
 		width: 415,
 		height: 739,
 	},
@@ -74,7 +74,7 @@ export default function LandingPage() {
 			<section className={styles.collectionSection} id="collection">
 				<div className={styles.sectionHeading}>
 					<div><p className={styles.eyebrow}>A PEEK INSIDE</p><h2>Pieces with personality.</h2></div>
-					<p>Find a look that feels like you.<br />There&apos;s always something lovely in store.</p>
+					<p>From statement dresses to thoughtful finishing touches.<br />Ask us what&apos;s in store today.</p>
 				</div>
 				<div className={styles.lookbook}>
 					{collection.map((item, index) => (
@@ -84,6 +84,10 @@ export default function LandingPage() {
 						</article>
 					))}
 				</div>
+				<div className={styles.collectionCta}>
+					<div><span className={styles.eyebrow}>FOUND YOUR LOOK?</span><p>Ask about today&apos;s availability, sizes and prices.</p></div>
+					<a href={`${whatsappUrl}?text=${encodeURIComponent("Hi, I saw the collection on your website. Could you please share current availability and prices?")}`} target="_blank" rel="noreferrer">Ask on WhatsApp <span>↗</span></a>
+				</div>
 			</section>
 
 			<section className={styles.visit} id="visit">
@@ -91,10 +95,15 @@ export default function LandingPage() {
 				<div className={styles.visitCopy}>
 					<p className={styles.eyebrow}>COME SAY HELLO</p>
 					<h2>Good style is even better in person.</h2>
-					<p>Come in, browse the collection, and let us help you find something you love.</p>
+					<p>Visit us on Argwings Kodhek Road in Nairobi. Message us to confirm today&apos;s opening hours or ask about a piece before you visit.</p>
+					<div className={styles.visitDetails}>
+						<div><span>FIND US</span><strong>Argwings Kodhek Road, Nairobi</strong></div>
+						<div><span>OPENING HOURS</span><strong>Message us for today&apos;s hours</strong></div>
+					</div>
 					<div className={styles.visitActions}>
 						<a href={mapUrl} target="_blank" rel="noreferrer">Get directions <span>↗</span></a>
 						<a href="tel:+254740321016">Call the boutique <span>↗</span></a>
+						<a href={`${whatsappUrl}?text=${encodeURIComponent("Hi, what are your opening hours today?")}`} target="_blank" rel="noreferrer">Ask on WhatsApp <span>↗</span></a>
 					</div>
 				</div>
 			</section>

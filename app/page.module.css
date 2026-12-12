@@ -301,6 +301,36 @@
 	font: 400 22px Georgia, "Times New Roman", serif;
 }
 
+.collectionCta {
+	margin-top: 24px;
+	padding: 20px 24px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 20px;
+	background: #f0e8df;
+}
+
+.collectionCta p {
+	margin: 6px 0 0;
+	color: var(--ink);
+	font: 17px Georgia, "Times New Roman", serif;
+}
+
+.collectionCta a {
+	padding: 13px 17px;
+	background: #48382f;
+	color: #fff;
+	text-decoration: none;
+	font-size: 11px;
+	font-weight: 700;
+	white-space: nowrap;
+}
+
+.collectionCta a:hover {
+	background: #9d7131;
+}
+
 .visit {
 	max-width: 1212px;
 	min-height: 430px;
@@ -343,6 +373,33 @@
 	max-width: 380px;
 	color: var(--muted);
 	font: 14px/1.85 Georgia, "Times New Roman", serif;
+}
+
+.visitDetails {
+	width: 100%;
+	max-width: 390px;
+	margin-top: 10px;
+	padding: 17px 0;
+	display: grid;
+	gap: 14px;
+	border-top: 1px solid rgba(83, 63, 45, 0.18);
+	border-bottom: 1px solid rgba(83, 63, 45, 0.18);
+}
+
+.visitDetails div {
+	display: grid;
+	gap: 5px;
+}
+
+.visitDetails span {
+	color: #a77e48;
+	font: 700 8px Arial, sans-serif;
+	letter-spacing: 1.7px;
+}
+
+.visitDetails strong {
+	color: #553f2d;
+	font: 14px Georgia, "Times New Roman", serif;
 }
 
 .visitActions {
@@ -482,6 +539,17 @@
 		font-size: 12px;
 	}
 
+	.collectionCta {
+		align-items: flex-start;
+		flex-direction: column;
+		gap: 14px;
+		padding: 18px;
+	}
+
+	.collectionCta p {
+		font-size: 15px;
+	}
+
 	.lookbook {
 		grid-template-columns: 1fr 1fr;
 		gap: 9px;
@@ -523,6 +591,10 @@
 
 	.visitCopy h2 {
 		font-size: 37px;
+	}
+
+	.visitDetails strong {
+		font-size: 13px;
 	}
 
 	.footer {
