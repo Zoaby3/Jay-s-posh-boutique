@@ -400,20 +400,55 @@
 	border-bottom: 1px solid rgba(83, 63, 45, 0.18);
 }
 
-.visitDetails div {
+.visitDetails > div {
 	display: grid;
 	gap: 5px;
 }
 
-.visitDetails span {
+.visitDetails > div > span {
 	color: #a77e48;
 	font: 700 8px Arial, sans-serif;
 	letter-spacing: 1.7px;
 }
 
-.visitDetails strong {
+.visitDetails > div > strong {
 	color: #553f2d;
 	font: 14px Georgia, "Times New Roman", serif;
+}
+
+.hoursList {
+	display: grid;
+	gap: 7px;
+}
+
+.hoursRow {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	color: #553f2d;
+	font: 12px/1.4 Arial, sans-serif;
+}
+
+.hoursRow span {
+	color: var(--muted);
+}
+
+.hoursRow strong {
+	font: 700 12px/1.4 Arial, sans-serif;
+	white-space: nowrap;
+}
+
+.hoursNote {
+	margin: 3px 0 0;
+	color: var(--muted);
+	font: italic 11px/1.5 Georgia, "Times New Roman", serif;
+}
+
+.hoursNote a {
+	color: #553f2d;
+	text-decoration-color: #a77e48;
+	text-underline-offset: 2px;
 }
 
 .detailLink {
@@ -626,7 +661,7 @@
 		font-size: 37px;
 	}
 
-	.visitDetails strong {
+	.visitDetails > div > strong {
 		font-size: 13px;
 	}
 

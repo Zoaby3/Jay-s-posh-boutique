@@ -125,10 +125,17 @@ export default function LandingPage() {
 				<div className={styles.visitCopy}>
 					<p className={styles.eyebrow}>COME SAY HELLO</p>
 					<h2>Good style is even better in person.</h2>
-					<p>Visit us on Argwings Kodhek Road in Nairobi. Check our Google profile for current opening hours and visit information.</p>
+					<p>Visit us on Argwings Kodhek Road in Nairobi. We&apos;re open six days a week; public holiday hours may differ.</p>
 					<div className={styles.visitDetails}>
 						<div><span>FIND US</span><strong>Argwings Kodhek Road, Nairobi</strong></div>
-						<div><span>OPENING HOURS</span><a className={styles.detailLink} href={googleBusinessUrl} target="_blank" rel="noreferrer">See current hours on Google <span>↗</span></a></div>
+						<div>
+							<span>OPENING HOURS</span>
+							<div className={styles.hoursList}>
+								<div className={styles.hoursRow}><span>Monday–Saturday</span><strong>10:00 am–8:00 pm</strong></div>
+								<div className={styles.hoursRow}><span>Sunday</span><strong>Closed</strong></div>
+							</div>
+							<p className={styles.hoursNote}>Public holiday hours may differ. <a href={googleBusinessUrl} target="_blank" rel="noreferrer">View Google profile <span>↗</span></a></p>
+						</div>
 						<div><span>GOOGLE RATING</span><a className={styles.detailLink} href={googleBusinessUrl} target="_blank" rel="noreferrer">4.8 stars · read reviews <span>↗</span></a></div>
 					</div>
 					<div className={styles.visitActions}>
