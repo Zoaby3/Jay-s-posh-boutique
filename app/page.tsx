@@ -129,6 +129,7 @@ export default function LandingPage() {
 					<div className={styles.visitDetails}>
 						<div><span>FIND US</span><strong>Argwings Kodhek Road, Nairobi</strong></div>
 						<div><span>OPENING HOURS</span><a className={styles.detailLink} href={googleBusinessUrl} target="_blank" rel="noreferrer">See current hours on Google <span>↗</span></a></div>
+						<div><span>GOOGLE RATING</span><a className={styles.detailLink} href={googleBusinessUrl} target="_blank" rel="noreferrer">4.8 stars · read reviews <span>↗</span></a></div>
 					</div>
 					<div className={styles.visitActions}>
 						<a href={mapUrl} target="_blank" rel="noreferrer">Get directions <span>↗</span></a>
