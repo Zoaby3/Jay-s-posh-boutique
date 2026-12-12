@@ -37,6 +37,14 @@
 	mix-blend-mode: multiply;
 }
 
+.socialIcon {
+	width: 16px;
+	height: 16px;
+	display: inline-block;
+	flex: 0 0 16px;
+	vertical-align: -3px;
+}
+
 .brand span,
 .footerBrand span {
 	font: 600 15px Georgia, "Times New Roman", serif;
@@ -63,6 +71,9 @@
 
 .nav nav .navCta {
 	padding: 12px 16px;
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
 	background: #48382f;
 	color: #fff;
 }
@@ -319,6 +330,9 @@
 
 .collectionCta a {
 	padding: 13px 17px;
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
 	background: #48382f;
 	color: #fff;
 	text-decoration: none;
@@ -410,6 +424,9 @@
 }
 
 .visitActions a {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
 	color: #553f2d;
 	text-decoration: none;
 	font-size: 11px;
@@ -440,6 +457,9 @@
 }
 
 .footer > a {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
 	color: #6f4f30;
 	text-decoration: none;
 	font-size: 11px;

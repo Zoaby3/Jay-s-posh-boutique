@@ -41,6 +41,25 @@ const collection = [
 	},
 ];
 
+function InstagramIcon() {
+	return (
+		<svg className={styles.socialIcon} viewBox="0 0 24 24" fill="none" aria-hidden="true">
+			<rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" strokeWidth="1.8" />
+			<circle cx="12" cy="12" r="4" stroke="currentColor" strokeWidth="1.8" />
+			<circle cx="17.5" cy="6.7" r="1.1" fill="currentColor" />
+		</svg>
+	);
+}
+
+function WhatsAppIcon() {
+	return (
+		<svg className={styles.socialIcon} viewBox="0 0 24 24" fill="none" aria-hidden="true">
+			<path d="M20.2 11.7a8.2 8.2 0 0 1-12.1 7.2L3.5 20l1.1-4.4a8.2 8.2 0 1 1 15.6-3.9Z" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />
+			<path d="M9 8.3c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.5l.7 1.7c.1.3 0 .5-.2.7l-.5.6c-.2.2-.2.4-.1.6.5.9 1.2 1.6 2.1 2.1.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.7-.1l1.6.8c.3.2.4.3.4.5 0 .3-.2 1.1-.7 1.5-.5.5-1.2.7-2 .5-1-.2-2.3-.8-3.6-2-1.1-1-1.9-2.3-2.1-3.3-.2-.9.1-1.7.5-2.2Z" fill="currentColor" />
+		</svg>
+	);
+}
+
 export default function LandingPage() {
 	return (
 		<main className={styles.landing}>
@@ -52,7 +71,7 @@ export default function LandingPage() {
 				<nav aria-label="Main navigation">
 					<Link href="#collection">Collection</Link>
 					<Link href="#visit">Visit us</Link>
-					<a className={styles.navCta} href={whatsappUrl} target="_blank" rel="noreferrer">WhatsApp us <span>↗</span></a>
+					<a className={styles.navCta} href={whatsappUrl} target="_blank" rel="noreferrer"><WhatsAppIcon /> WhatsApp us <span>↗</span></a>
 				</nav>
 			</header>
 
@@ -87,7 +106,7 @@ export default function LandingPage() {
 				</div>
 				<div className={styles.collectionCta}>
 					<div><span className={styles.eyebrow}>FOUND YOUR LOOK?</span><p>Ask about today&apos;s availability, sizes and prices.</p></div>
-					<a href={`${whatsappUrl}?text=${encodeURIComponent("Hi, I saw the collection on your website. Could you please share current availability and prices?")}`} target="_blank" rel="noreferrer">Ask on WhatsApp <span>↗</span></a>
+					<a href={`${whatsappUrl}?text=${encodeURIComponent("Hi, I saw the collection on your website. Could you please share current availability and prices?")}`} target="_blank" rel="noreferrer"><WhatsAppIcon /> Ask on WhatsApp <span>↗</span></a>
 				</div>
 			</section>
 
@@ -104,7 +123,7 @@ export default function LandingPage() {
 					<div className={styles.visitActions}>
 						<a href={mapUrl} target="_blank" rel="noreferrer">Get directions <span>↗</span></a>
 						<a href="tel:+254740321016">Call the boutique <span>↗</span></a>
-						<a href={`${whatsappUrl}?text=${encodeURIComponent("Hi, what are your opening hours today?")}`} target="_blank" rel="noreferrer">Ask on WhatsApp <span>↗</span></a>
+						<a href={`${whatsappUrl}?text=${encodeURIComponent("Hi, what are your opening hours today?")}`} target="_blank" rel="noreferrer"><WhatsAppIcon /> Ask on WhatsApp <span>↗</span></a>
 					</div>
 				</div>
 			</section>
@@ -112,8 +131,8 @@ export default function LandingPage() {
 			<footer className={styles.footer}>
 				<div className={styles.footerBrand}><Image src="/boutique-brand-mark.png" alt="" width={38} height={38} /><span>Jay&apos;s Posh Boutique</span></div>
 				<p>Made for the love of looking lovely.</p>
-				<a href={instagramUrl} target="_blank" rel="noreferrer" aria-label="Follow Jay's Posh Boutique on Instagram">◎ Instagram <span>↗</span></a>
-				<a href={whatsappUrl} target="_blank" rel="noreferrer">Say hello on WhatsApp <span>↗</span></a>
+				<a href={instagramUrl} target="_blank" rel="noreferrer" aria-label="Follow Jay's Posh Boutique on Instagram"><InstagramIcon /> Instagram <span>↗</span></a>
+				<a href={whatsappUrl} target="_blank" rel="noreferrer"><WhatsAppIcon /> Say hello on WhatsApp <span>↗</span></a>
 			</footer>
 		</main>
 	);
